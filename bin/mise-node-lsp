@@ -1,0 +1,21 @@
+#!/bin/sh
+
+set -eu
+
+server=${1:?missing language-server executable}
+shift
+
+mise_data=${MISE_DATA_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/mise}
+
+# Prefer an installed Node environment that actually contains the server.
+# The system mise config may move the active Node version during updates,
+# while the npm language-server packages can remain in an older installation.
+for node_root in "$mise_data"/installs/node/*; do
+	server_path="$node_root/bin/$server"
+	if [ -x "$server_path" ]; then
+		exec "$server_path" "$@"
+	fi
+done
+
+echo "Neovim LSP server not found in any mise Node installation: $server" >&2
+exit 127

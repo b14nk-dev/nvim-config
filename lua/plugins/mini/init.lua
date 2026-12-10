@@ -1,0 +1,43 @@
+vim.pack.add({
+	"https://github.com/nvim-mini/mini.ai",
+	"https://github.com/nvim-mini/mini.align",
+	"https://github.com/nvim-mini/mini.bracketed",
+	"https://github.com/nvim-mini/mini.bufremove",
+	"https://github.com/nvim-mini/mini.clue",
+	"https://github.com/nvim-mini/mini.cmdline",
+	"https://github.com/nvim-mini/mini.comment",
+	"https://github.com/nvim-mini/mini.diff",
+	"https://github.com/nvim-mini/mini.extra",
+	"https://github.com/nvim-mini/mini.hipatterns",
+	"https://github.com/nvim-mini/mini.icons",
+	"https://github.com/nvim-mini/mini.indentscope",
+	"https://github.com/nvim-mini/mini.jump2d",
+	"https://github.com/nvim-mini/mini.move",
+	"https://github.com/nvim-mini/mini.notify",
+	"https://github.com/nvim-mini/mini.pairs",
+	"https://github.com/nvim-mini/mini.pick",
+	"https://github.com/nvim-mini/mini.splitjoin",
+	"https://github.com/nvim-mini/mini.surround",
+	"https://github.com/nvim-mini/mini.trailspace",
+})
+
+require("plugins.mini.ai")
+require("plugins.mini.align")
+require("plugins.mini.bracketed")
+require("plugins.mini.bufremove")
+require("plugins.mini.cmdline")
+require("plugins.mini.clue")
+require("plugins.mini.comment")
+require("plugins.mini.diff")
+require("plugins.mini.extra")
+require("plugins.mini.hipatterns")
+require("plugins.mini.icons")
+require("plugins.mini.indentscope")
+require("plugins.mini.jump2d")
+require("plugins.mini.move")
+require("plugins.mini.notify")
+require("plugins.mini.pairs")
+require("plugins.mini.pick")
+require("plugins.mini.splitjoin")
+require("plugins.mini.surround")
+require("plugins.mini.trailspace")

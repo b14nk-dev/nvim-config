@@ -1,0 +1,12 @@
+vim.loader.enable()
+vim.g.mapleader = " "
+require("colorscheme")
+require("plugins")
+require("lsp")
+require("options")
+require("keymaps")
+require("statusline")
+require("autocmd")
+require("diagnostics")
+require("formatting")
+require("commands")
